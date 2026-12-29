@@ -1,6 +1,6 @@
 # Hi, I'm Sathish Mangati 👋
 
-**Mechanical Engineer · Data Analyst · Quality and Production — based in Berlin, Germany**
+**Mechanical Engineer · Data Analyst · Quality and Production based in Berlin, Germany**
 
 I build with data, and I have also built the product. My background combines mechanical engineering, hands-on production and quality work, and data analysis with SQL, Python, Power BI and Excel.
 
@@ -16,12 +16,12 @@ I build with data, and I have also built the product. My background combines mec
 
 ## Featured projects
 
-- [Cohort Analysis](https://github.com/sathishmangati/Cohort-Analysis) — grouping users by when they first appear and tracking how each cohort behaves over time.
-- [Autonomous Vehicle Lane Detection](https://github.com/sathishmangati/Capstone_Project) — finding lane markings in road imagery with Python and computer vision.
-- [SQL Housing Data Cleaning](https://github.com/sathishmangati/Data-Cleaning-Transformation-in-SQL-Housing-Data-Case-Study) — making a messy housing dataset analysis-ready in SQL.
-- [Real-Time COVID-19 SQL](https://github.com/sathishmangati/Real-Time-COVID-19-Data-Analysis-Using-SQL) — querying COVID-19 data in SQL to follow cases over time.
-- [Movie Correlation with Python](https://github.com/sathishmangati/Movie-Correlation-Project-with-Python) — exploring which movie attributes move with box office performance.
-- [Amazon Web Scraping](https://github.com/sathishmangati/AmazonWebScrapping) — collecting product data from Amazon pages with Python.
+- [Cohort Analysis](https://github.com/sathishmangati/Cohort-Analysis) grouping users by when they first appear and tracking how each cohort behaves over time.
+- [Autonomous Vehicle Lane Detection](https://github.com/sathishmangati/Capstone_Project) finding lane markings in road imagery with Python and computer vision.
+- [SQL Housing Data Cleaning](https://github.com/sathishmangati/Data-Cleaning-Transformation-in-SQL-Housing-Data-Case-Study) making a messy housing dataset analysis-ready in SQL.
+- [Real-Time COVID-19 SQL](https://github.com/sathishmangati/Real-Time-COVID-19-Data-Analysis-Using-SQL) querying COVID-19 data in SQL to follow cases over time.
+- [Movie Correlation with Python](https://github.com/sathishmangati/PortfolioProject) exploring which movie attributes move with box office performance.
+- [Amazon Web Scraping](https://github.com/sathishmangati/Amazon-Web-Scrapping-) collecting product data from Amazon pages with Python.
 
 ## Skills
 
@@ -33,4 +33,4 @@ I build with data, and I have also built the product. My background combines mec
 - 🌐 Portfolio: https://sathishmangati.github.io
 - 📧 Email: mangatisathish04@gmail.com
 
-Thanks for stopping by — feel free to explore the projects above.
+Thanks for stopping by, feel free to explore the projects above.
